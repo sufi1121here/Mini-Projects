@@ -4,14 +4,13 @@ A production-grade, offline-first Markdown notes application powered by **pure V
 
 ---
 
-## 🌟 Why This Impresses Recruiters & International Clients
+## 🏛️ Architecture & Persistence Design
 
-Most frontend developers rely on `localStorage` for simple persistence. However, `localStorage` has critical flaws:
-* It is **synchronous and blocks the main thread**, causing UI jank when handling large payloads.
-* It is **capped at ~5MB**.
-* It can only store serialized string values.
+While simple apps rely on `localStorage`, it has significant production limitations:
+* **Synchronous main-thread blocking:** Causes UI freezes during heavy read/writes.
+* **Storage quota:** Capped at ~5MB of serialized string data.
 
-This project showcases mastery over **IndexedDB**, the standard enterprise-grade client-side database:
+This application implements **IndexedDB**, the browser's native transactional database engine:
 * **Transactional integrity:** Uses `readonly` and `readwrite` transactions to guarantee data consistency.
 * **Asynchronous performance:** Zero UI freezing while querying or saving large note collections.
 * **Indexes & Querying:** Demonstrates object stores and indexed queries by timestamp, tags, and pinned state.

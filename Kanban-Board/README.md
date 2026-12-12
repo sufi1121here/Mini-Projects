@@ -4,14 +4,12 @@ A high-performance, interactive Kanban board built with **pure Vanilla JavaScrip
 
 ---
 
-## 🌟 Why This Impresses Recruiters & International Clients
+## 🏛️ Architecture & Native Drag-and-Drop Engine
 
-Most junior and mid-level frontend developers rely heavily on bulky external npm libraries like `react-beautiful-dnd` or `sortablejs` just to achieve basic drag-and-drop.
-
-This project implements the drag-and-drop physics and list-reordering engine **entirely from scratch using native Web APIs**:
+Without relying on external npm libraries (such as `react-beautiful-dnd` or `sortablejs`), this application implements a custom drag-and-drop reordering engine using pure browser platform standards:
 * **Native HTML5 Drag & Drop Lifecycle:** Complete orchestration of `dragstart`, `dragover`, `dragleave`, `drop`, and `dragend` events.
 * **Viewport Geometry Math (`getDragAfterElement`):** Uses `element.getBoundingClientRect()` and `e.clientY` to calculate exact vertical offsets and render real-time insertion indicator lines.
-* **Complex Multi-Dimensional State Management:** Seamlessly reorganizes tasks within the same column or transfers them across columns while maintaining index integrity.
+* **Multi-Dimensional State Management:** Seamlessly reorganizes tasks within the same column or transfers them across columns while maintaining index integrity.
 * **Zero Dependencies:** Pure HTML5, CSS3, and ES6+ JavaScript.
 
 ---
