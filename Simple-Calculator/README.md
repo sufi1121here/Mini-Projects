@@ -4,11 +4,11 @@ A secure mathematical expression evaluator and compiler-inspired AST inspector b
 
 ---
 
-## 🌟 Why This Impresses Recruiters & International Clients
+## 🏛️ Architecture & Security Foundations
 
-Junior developers typically implement web calculators using JavaScript's native `eval()` function, introducing catastrophic **Cross-Site Scripting (XSS)** and arbitrary code execution vulnerabilities.
+Standard web calculators often rely on JavaScript's native `eval()` or `Function()` constructor, introducing severe **Cross-Site Scripting (XSS)** and arbitrary code execution vectors.
 
-This project demonstrates software security and compiler construction fundamentals:
+This engine implements a dedicated, secure evaluation pipeline:
 1. **Lexical Analysis (Tokenizer):** Converts raw input character streams into structured typed tokens (`NUMBER` and `OPERATOR`) using regular expressions and scanner passes.
 2. **Deterministic Two-Pass Precedence Parser:**
    - **Pass 1 (High Precedence):** Resolves multiplication (`*`) and division (`/`) operations first.

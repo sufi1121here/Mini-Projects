@@ -4,11 +4,9 @@ A custom Virtual DOM implementation, reconciliation renderer, and reactive state
 
 ---
 
-## 🌟 Why This Impresses Recruiters & International Clients
+## 🏛️ Architecture & Core Mechanics
 
-Most frontend developers know how to use React, but very few understand **how React actually works under the hood**.
-
-This project proves you understand the internal architecture of modern UI frameworks:
+This system implements the foundational mechanics powering modern declarative UI libraries:
 * **The Virtual DOM Concept (`h()`):** Functions as the JSX/compiler target. Converts simple JavaScript invocations into a lightweight in-memory tree of virtual nodes (`{ type, props, children }`).
 * **True Recursive Tree Diffing (`diff()`):** Replaces naive `innerHTML = ''` DOM recreation with an in-place tree diffing algorithm. It recursively compares `oldVNode` vs `newVNode`, updates text nodes directly via `nodeValue`, patches mutated attributes, and adds/removes elements at exact child indices.
 * **Fine-Grained Prop & Event Patcher (`patchProps()`):** Diffs previous properties against incoming properties, manages DOM listener closures, and maintains controlled input values/focus.
