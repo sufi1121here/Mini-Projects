@@ -1,21 +1,12 @@
 # Web Platform & Architecture Lab ⚡
 
-While I build large-scale applications using modern frameworks like React and Next.js, this repository serves as my **engineering lab for core web platform fundamentals and browser architecture**. 
+A modular engineering laboratory dedicated to **browser platform APIs, algorithmic runtimes, and client-side systems architecture** built with **pure Vanilla JavaScript (ES6+), HTML5, and CSS3**—with zero external npm dependencies.
 
-Here, I focus on building robust, high-performance applications using **pure Vanilla JavaScript, HTML5, and CSS3**—without relying on heavy frameworks. By building complex features from scratch, I demonstrate a deep understanding of browser APIs, algorithms, state management, and software architecture.
-
-## Core Philosophy & Tech Stack
-*   **Vanilla JavaScript (ES6+):** Writing clean, object-oriented, and functional code for advanced logic (e.g., custom parsers, state management).
-*   **HTML5 & CSS3:** Emphasizing semantic markup, accessibility (a11y), responsive design, and modern CSS architecture without utility libraries.
-*   **Engineering Standards:** Integrating modern tooling like Vite, unit testing (Vitest/Jest), and CI/CD pipelines to ensure code quality even in small projects.
-
-## Key Competencies Demonstrated
-International clients and recruiters look for robust engineering beyond just "making it work". This repository showcases:
-*   **Web Accessibility (a11y):** Semantic HTML, ARIA roles, and keyboard navigation to meet global accessibility standards (WCAG).
-*   **Web Performance:** Optimized DOM manipulation, understanding of the critical rendering path, minimizing repaints/reflows, and using `requestAnimationFrame`.
-*   **Modern Browser APIs:** Utilizing LocalStorage, Intersection Observer, Canvas API, and Web Workers.
-*   **Security Best Practices:** Avoiding XSS vulnerabilities by sanitizing inputs and completely avoiding dangerous functions like `eval()` (as seen in the Calculator refactor).
-*   **Advanced CSS Architecture:** Using CSS Custom Properties (variables) for dark/light theming, CSS Grid/Flexbox, and responsive mobile-first design.
+## Core Engineering Principles
+*   **Zero-Dependency Vanilla JavaScript:** Custom parsers, state reconciliation, and mathematical DSP synthesized directly on native browser engines.
+*   **Native Browser Platform Standards:** Direct integration with Web Audio API, Canvas 2D, IndexedDB, and the HTML5 Drag & Drop API.
+*   **Defensive & Secure Design:** Total elimination of dynamic evaluation (`eval()`), input sanitization, and strict floating-point precision normalization.
+*   **Performance & Rendering:** Hardware-accelerated canvas redraws, drift-free lookahead audio scheduling, and in-place DOM patching to avoid layout thrashing.
 
 ## Showcase Projects
 

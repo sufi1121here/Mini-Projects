@@ -4,15 +4,13 @@ A professional, hardware-accelerated sound synthesis suite and 16-step rhythm se
 
 ---
 
-## 🌟 Why This Impresses Recruiters & International Clients
+## 🏛️ Architecture & Digital Signal Processing (DSP)
 
-95% of frontend developers only know how to trigger sound by playing static `.mp3` files via `<audio>` elements.
-
-This project demonstrates deep mastery of **Digital Signal Processing (DSP)** and **browser hardware multimedia APIs**:
-* **Pure Mathematical Sound Synthesis:** Zero external audio samples. All drum sounds (Kick, Snare, Hi-Hat) and synth voices are generated on-the-fly using oscillators, custom frequency modulation, envelopes, and procedural white noise buffers.
-* **Lookahead Clock Scheduling:** Solves the notorious browser timer jitter issue. While `setInterval` drifts by 10–50ms (ruining musical grooves), this engine uses Chris Wilson’s standard **Web Audio lookahead algorithm** running against `audioContext.currentTime` with microsecond accuracy.
+Rather than triggering pre-recorded `.mp3` samples via `<audio>` tags, this studio is a hardware-accelerated sound generation engine built on the Web Audio API:
+* **Mathematical Audio Synthesis:** Zero external audio samples. All drum sounds (Kick, Snare, Hi-Hat) and synth voices are generated mathematically on-the-fly using oscillators, custom frequency modulation, envelopes, and procedural white noise buffers.
+* **Lookahead Clock Scheduling:** Solves standard browser timer jitter. While `setInterval` drifts by 10–50ms, this engine uses Chris Wilson’s standard **Web Audio lookahead algorithm** running against `audioContext.currentTime` with sample-accurate precision.
 * **Real-time Frequency Analysis & Visualization:** Connects an `AnalyserNode` to master output and computes FFT time-domain byte arrays to render a fluid 60FPS oscilloscope on an HTML5 Canvas using `requestAnimationFrame`.
-* **Polyphonic & Expressive Input:** Supports simultaneous piano key playing via mouse, touch, and computer keyboard bindings with configurable ADSR envelopes.
+* **Polyphonic & Expressive Input:** Supports simultaneous piano key playing via mouse, touch, and physical keyboard bindings with configurable ADSR envelopes.
 
 ---
 

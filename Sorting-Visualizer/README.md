@@ -4,15 +4,13 @@ A real-time algorithm visualizer and complexity analysis suite built with **Vani
 
 ---
 
-## 🌟 Why This Impresses Recruiters & International Clients
+## 🏛️ Architecture & Technical Differentiators
 
-Most frontend developers build sorting visualizers with DOM `<div>` bars that suffer from layout thrashing and DOM reflow penalties at large array sizes.
-
-This project demonstrates deep computational engineering:
-1. **60FPS Hardware-Accelerated Canvas Rendering:** Uses raw `HTML5 Canvas 2D Context` with High-DPR scaling (`window.devicePixelRatio`) to draw hundreds of array bars without triggering browser DOM layout recalculations.
+Unlike naive sorting visualizers built with DOM `<div>` elements that cause severe browser reflow and layout thrashing, this engine utilizes:
+1. **60FPS Hardware-Accelerated Canvas Rendering:** Uses raw `HTML5 Canvas 2D Context` with High-DPR scaling (`window.devicePixelRatio`) to render large arrays without DOM layout recalculations.
 2. **Audio-Frequency Synthesis (Web Audio DSP):** Uses the browser's native `AudioContext` to synthesize real-time triangle-wave micro-tones directly mapped to element values ($150\text{Hz} - 850\text{Hz}$) with logarithmic exponential gain decay envelopes.
-3. **Real-Time Telemetry Instrumentation:** Live instrumentation measures exact **Comparisons**, **Array Accesses / Swaps**, and **Execution Latency** in seconds.
-4. **Dynamic Big-O Complexity Profiling:** Instant visual readout of Best, Average, and Worst-case Time Complexities alongside Auxiliary Space and Stability classifications.
+3. **Live Execution State Tracer & Telemetry:** Continuously instruments runtime **Comparisons**, **Array Accesses / Swaps**, execution time, and real-time algorithmic phases (e.g., partitioning, pivot locking, merging).
+4. **Dynamic Big-O Complexity Profiling:** Real-time visual readout of Best, Average, and Worst-case Time Complexities alongside Auxiliary Space and Stability classifications.
 
 ---
 
